@@ -2,7 +2,25 @@
 # Change Log for eventbus-api
 
 
-# [0.10.0.0](https://github.com/davidsowerby/eventbus-api/tree/) (2018-01-08)
+# [0.10.0.1](https://github.com/davidsowerby/eventbus-api/tree/) (2018-01-09)
+
+## Summary
+
+- See [81](https://github.com/davidsowerby/kaytee-plugin/issues/81) - replaced build.gradle file
+
+
+## Issues closed
+   None
+
+## Detail
+
+See [81](https://github.com/davidsowerby/kaytee-plugin/issues/81) - replaced build.gradle file
+
+
+---
+---
+
+# [0.10.0.0](https://github.com/davidsowerby/eventbus-api/tree/0.10.0.0) (2018-01-08)
 
 ## Summary
 

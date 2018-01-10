@@ -2,7 +2,35 @@
 # Change Log for eventbus-api
 
 
-# [0.10.0.1](https://github.com/davidsowerby/eventbus-api/tree/) (2018-01-09)
+# [0.11.0.0](https://github.com/davidsowerby/eventbus-api/tree/) (2018-01-10)
+
+## Summary
+
+- Removed `BusProvider`s - they are unnecessary as the more general Guice Provider<ABus> can be used
+- Fix [5](https://github.com/davidsowerby/eventbus-api/issues/5) SubscribeTo javadoc expanded
+
+
+## Issues closed
+
+### Documentation
+- [5](https://github.com/davidsowerby/eventbus-api/issues/5) Behaviour of subscribeTo
+ 
+
+
+## Detail
+
+Removed `BusProvider`s - they are unnecessary as the more general Guice Provider<ABus> can be used
+
+
+---
+
+Fix [5](https://github.com/davidsowerby/eventbus-api/issues/5) SubscribeTo javadoc expanded
+
+
+---
+---
+
+# [0.10.0.1](https://github.com/davidsowerby/eventbus-api/tree/0.10.0.1) (2018-01-09)
 
 ## Summary
 

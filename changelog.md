@@ -2,7 +2,25 @@
 # Change Log for eventbus-api
 
 
-# [0.11.0.0](https://github.com/davidsowerby/eventbus-api/tree/) (2018-01-10)
+# [0.12.0.0](https://github.com/davidsowerby/eventbus-api/tree/) (2018-04-03)
+
+## Summary
+
+- Update Kotlin, Gradle and KayTee
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update Kotlin, Gradle and KayTee
+
+
+---
+---
+
+# [0.11.0.0](https://github.com/davidsowerby/eventbus-api/tree/0.11.0.0) (2018-01-10)
 
 ## Summary
 
